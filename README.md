@@ -4,7 +4,7 @@ Benvenuto nel mio primo repository GitHub.
 
 ## Descrizione
 
-Questo progeto è il mio punto di partenza per imparare git e GitHub.
+Questo progetto è il mio punto di partenza per imparare git e GitHub.
 
 ## Come iniziare
 
